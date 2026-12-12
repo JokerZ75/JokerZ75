@@ -2,23 +2,24 @@
 
 ## About Me
 
-I'm a passionate Software Engineer, enthusiastic about music as I'm in a band in my free time and I enjoy gaming aswell. I love to explore new technologies and build cool projects. My goal is to learn new skills and become the best developer that I can.
+I'm a Software Engineer with a First-Class BEng (Hons) in Software Engineering and commercial experience developing and maintaining large-scale enterprise applications.
+
+I enjoy solving complex problems, improving existing systems and building maintainable software. I'm particularly interested in software architecture, backend development and exploring how systems can be designed to remain reliable and scalable over time.
+
+Outside of software development, I enjoy gaming and music.
 
 ## Skills
 
-- 💻 Programming Languages: JS, TS, C#, PHP
-- 🚀 Frameworks and Libraries: React.js, Node.js, Next.js, Jquery, Tailwind.css
-- 🌐 Web Technologies: HTML, CSS, SCSS, PHP 
-- 📊 Databases: MongoDB, MySQL
-- ⚙️ Tools and DevOps: Git, Docker
+- 💻 **Languages:** C#, JavaScript, TypeScript, Python, SQL
+- 🚀 **Frameworks & Libraries:** .NET, ASP.NET MVC, React, Next.js, Node.js, Express.js, Tailwind CSS
+- 🌐 **Web Technologies:** HTML, CSS, SCSS
+- 📊 **Databases & Cloud:** MongoDB, MySQL, Microsoft Azure, Azure Service Bus, Azure Cosmos DB
+- ⚙️ **Tools & Technologies:** Git, TFS, TFVC, Docker
 
 ## GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=JokerZ75&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JokerZ75&show_icons=true&theme=radical)
 
 ## Connect with Me
 
-Let's connect and collaborate on exciting projects:
-
-- 📧 Email: [Email me](mailto:deac.dev@gmail.com)
-- 🌐 Website: [My Portfolio](https://portfolio.dhughes.dev/)
+- 📧 **Email:** [deacon.hughes.dev@pm.me](mailto:deacon.hughes.dev@pm.me)
