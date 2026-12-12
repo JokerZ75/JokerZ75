@@ -22,4 +22,4 @@ Outside of software development, I enjoy gaming and music.
 
 ## Connect with Me
 
-- 📧 **Email:** [deacon.hughes.dev@pm.me](mailto:deacon.hughes.dev@pm.me)
+- 📧 Email: [Email me](mailto:deac.dev@gmail.com)
